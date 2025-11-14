@@ -1,0 +1,5 @@
+packages:
+  - 'packages/*'
+
+catalog:
+  unplugin-vue: 7.0.5
