@@ -9,7 +9,7 @@ const count = ref(0)
 </script>
 
 <template>
-  <button class="my-button" @click="count++">
+  <button class="my-button m-2px" @click="count++">
     my button<br />
     type: {{ type }}<br />
     count: {{ count }}

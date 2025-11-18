@@ -3,3 +3,6 @@ packages:
 
 catalog:
   unplugin-vue: 7.0.5
+
+overrides:
+  unrun: 0.2.10
